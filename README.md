@@ -101,13 +101,7 @@ I am a **BS Data Science** undergraduate at **FAST-NUCES Islamabad** (Batch '24)
 
 ---
 
-### Beyond the Terminal
 
-- **Competitions & Campus:** Active participant in FAST-NUCES tech competitions (*NaSCon '25 Bug Catcher* & *NaSCon '26 Operation Blackout*) and campus pickup sports.
-- **Co-op & Strategy Gaming:** Frontlining as a Galio Support main in *League of Legends*, alongside tactical 4-player expeditions in *GTFO*, *Risk of Rain 2*, and *Valorant*.
-- **Hardware & Media:** Customizing Hall-effect mechanical keyboards, tuning IEM audio setups, and keeping up with *One Piece*, *Vinland Saga*, and *Blue Lock*.
-
----
 
 ### GitHub Telemetry
 
