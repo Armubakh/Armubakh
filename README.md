@@ -39,7 +39,6 @@ I am a **BS Data Science** undergraduate at **FAST-NUCES Islamabad** (Batch '24)
 | Role & Organization | Focus Area | Key Contributions |
 | :--- | :--- | :--- |
 | **Cybersecurity Intern**<br/>*AgriStreams* (`NDA`) | `ML Security` `Network Defense` | Engineered a Python-based machine learning firewall to inspect, classify, and mitigate anomalous web traffic in real time. |
-| **Remote AI Intern**<br/>*FlyRank* | `Agentic AI` `RAG` | Designed autonomous agent workflows, Retrieval-Augmented Generation (RAG) pipelines, and structured context-engineering systems. |
 | **Undergraduate Researcher**<br/>*FAST-NUCES Islamabad* | `LLM Evaluation` `Data Viz` | Investigating LLM benchmark dataset contamination, data leakage vectors, and machine unlearning alongside interactive D3.js & Power BI analytics. |
 
 ---
